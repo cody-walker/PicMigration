@@ -7,12 +7,12 @@ The client wants to backup photos from their device to an external/backup disk. 
 
 <h2>Tools Used</h2>
 
-- <b>Disk Utility</b> 
-- <b>External/Backup Disk</b>
+- Disk Utility
+- External/Backup Disk
 
 <h2>Environments Used </h2>
 
-- <b>MacOS Sierra </b>(version 10.12.6)
+- MacOS Sierra (version 10.12.6)
 
 <h2>Program walk-through:</h2>
 
