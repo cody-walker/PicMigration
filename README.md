@@ -5,7 +5,7 @@ The client wants to backup photos from their device to an external/backup disk. 
 <br />
 
 
-<h2>Languages and Utilities Used</h2>
+<h2>Tools Used</h2>
 
 - <b>Disk Utility</b> 
 - <b>External/Backup Disk</b>
