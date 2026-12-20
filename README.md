@@ -1,4 +1,4 @@
-<h1>Mac Photo Migration</h1>
+<h1>Mac Photo Library Migration</h1>
 
 <h2>Description</h2>
 The client wants to backup photos from their device to an external/backup disk. Upon investigating the client’s current process, it was uncovered they were attempting to copy/paste the existing photos to a new folder on the startup disk which caused the machine to stall due to having limited local disk space.
